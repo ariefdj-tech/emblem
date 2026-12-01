@@ -1,13 +1,13 @@
 {
   "@context": "https://w3id.org/openbadges/v2",
   "type": "Assertion",
-  "id": "ariefdj-tech.github.io/emblem/assertion2.json",
+  "id": "https://ariefdj-tech.github.io/emblem/assertion2.json",
   "recipient": {
     "type": "email",
     "hashed": false,
     "identity": "arief.d.j@gmail.com"
   },
-  "badge": "ariefdj-tech.github.io/emblem/badgeclass.json",
+  "badge": "https://ariefdj-tech.github.io/emblem/badgeclass.json",
   "issuedOn": "2026-12-01T13:14:00Z",
   "verification": {
     "type": "HostedBadge"
