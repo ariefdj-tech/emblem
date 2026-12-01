@@ -1,10 +1,10 @@
 {
-  "@context": "https://w3id.org",
+  "@context": "https://w3id.org/openbadges/v2",
   "type": "BadgeClass",
   "id": "https://ariefdj-tech.github.io/emblem/badgeclass.json",
   "name": "Arief_Djae",
   "description": "Verified badge for Arief_Djae.",
-  "image": "https://github.io",
+  "image": "https://github.io/emblem/badge.svg",
   "criteria": {
     "narrative": "Awarded to Arief_Djae."
   },
