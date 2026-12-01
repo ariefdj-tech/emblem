@@ -1,0 +1,7 @@
+{
+  "@context": "https://w3id.org",
+  "type": "Issuer",
+  "id": "https://ariefdj-tech.github.io/openbadges/issuer.json",
+  "name": "Arief_Djae",
+  "url": "https://facebook.com"
+}
