@@ -1,5 +1,5 @@
 {
-  "@context": "https://w3id.org",
+  "@context": "https://w3id.org/openbadges/v2",
   "type": "Assertion",
   "id": "https://ariefdj-tech.github.io/emblem/assertion.json",
   "recipient": {
